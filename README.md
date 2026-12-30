@@ -25,10 +25,4 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## Controls
-
-- `ESC` or `Q`: Quit
-- `F`: Toggle Fullscreen / Windowed
-- `SPACE`: Pause / Resume
-- `R`: Replay the particle scatter-to-face intro
 
