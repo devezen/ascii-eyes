@@ -32,6 +32,3 @@ python main.py
 - `SPACE`: Pause / Resume
 - `R`: Replay the particle scatter-to-face intro
 
-## Apni Video Kaise Lagayein?
-
-Bas kisi bhi close-up blinking eyes video (ya reel/portrait clip) ka naam `eyes.mp4` rakh kar `assets/` folder mein replace kar do. Background song ke liye koi bhi `.mp3` file `assets/music.mp3` naam se daal do — automatic play ho jayega!
