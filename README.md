@@ -7,7 +7,7 @@ Monochrome ASCII art video renderer inspired by the viral blinking eyes animatio
 ```text
 ascii-blinking-eyes/
 ├── assets/
-│   ├── eyes.mp4              # Apni close-up blinking eyes video (auto-generated demo included)
+│   ├── eyes.mp4               # (auto-generated demo included)
 │   └── music.mp3             # (Optional) Background song
 ├── config.py                 # Symbols, resolution, font size, intro settings
 ├── ascii_processor.py        # OpenCV video-to-ASCII engine (aspect ratio + 5-95 percentile)
