@@ -1,5 +1,4 @@
-# ASCII Blinking Eyes (Python + Pygame + OpenCV)
-
+# ASCII Blinking Eyes 
 Monochrome ASCII art video renderer inspired by the viral blinking eyes animation, using the exact symbol ramp ` .:-=+*#%@` with anti-flicker contrast normalization and a scatter-to-face particle intro.
 
 ## Folder Structure
